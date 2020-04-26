@@ -5,7 +5,7 @@
 * Heroku deployed.
 ## Tasks
 # 1. Tables:
-* Table of books(Sorted or separate tables by first character) (id|name|author|genre|is_available|local_popularity):
+* Table of books(Sorted or separate tables by first character) (id|name|author|genre|release_date|is_available|local_popularity):
     * availability table could be separated from main;
     * field is_available should be updatable for some roles;
 * Table of clients(could be also sorted by surname) (id|name|surname|client_card_id|is_debtor);
