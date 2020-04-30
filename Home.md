@@ -10,7 +10,7 @@
     * field is_available should be updatable for some roles;
 * Table clients(could be also sorted by surname) (id|name|surname|birth_day|client_card_id|is_debtor);
 * Table client_cards (id|client_id|book_id|booking_date|is_booked|returning_date);
-* Table client_statistics (id|client_id|registration_date|discount|book_donatinos|donations).
+* Table client_account (id|client_id|registration_date|discount|book_donatinos|donations).
 # 2. REST API:
 * GET requests:
     * get client (client_id);
