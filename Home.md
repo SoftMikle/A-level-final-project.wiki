@@ -22,7 +22,6 @@
     * get free books by name (book_name);
     * get books by author (author_name);
     * get page of books by genre (books_genre, page_number, page_size);
-    * get page of books by genre and popularity (books_genre, page_number, page_size, by_popularity);
     * get page of books popularity ( page_number, page_size, by_popularity);
 * POST requests:
     * create client (client_name, client_surname, birth_day);
