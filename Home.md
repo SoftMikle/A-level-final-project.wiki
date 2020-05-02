@@ -17,7 +17,6 @@
     * get client with statistics (client_id);
     * get client by book (book_id);
     * get all client books (client_id);
-    * get client's book (client_id, book_id);
     * get client history(client_id);
     * get books by name (book_name);
     * get free books by name (book_name);
